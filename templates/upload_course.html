@@ -1,0 +1,8 @@
+<!-- templates/upload_course.html -->
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="title" placeholder="Course Title" required>
+    <textarea name="description" placeholder="Course Description"></textarea>
+    <input type="number" name="price" placeholder="Price">
+    <button type="submit">Upload</button>
+</form>
